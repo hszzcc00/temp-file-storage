@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1767784301417,
+      "tag": "0000_tricky_solo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1767784451152,
+      "tag": "0001_redundant_amazoness",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1767786885987,
+      "tag": "0002_pale_gamora",
+      "breakpoints": true
+    }
+  ]
+}
